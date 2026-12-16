@@ -1,7 +1,7 @@
 package bowling;
 
 public class PartieMultiJoueurs implements IPartieMultiJoueurs{
-	private String noms ; 
+	private String[] noms ; 
 	private PartieMonoJoueur[] parties; 
 	private int courant;
 	
@@ -12,7 +12,7 @@ public class PartieMultiJoueurs implements IPartieMultiJoueurs{
 		}
 		noms = nomsdesjoueurs.clone();
 		parties = new PartieMonoJoueur[noms.length];
-		for(int i =0, i< noms.length, i++){
+		for(int i =0; i< noms.length; i++){
 			parties[i]=new PartieMonoJoueur();
 		}
 		courant = 0;

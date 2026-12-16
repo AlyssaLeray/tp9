@@ -78,7 +78,7 @@ public class Tour {
 		boulesLancees++;
 		if (boulesLancees == 1) {
 			quillesAbattuesLancer1 = combien;
-		} else if (boulesLancees == 2) {
+		} else {
 			quillesAbattuesLancer2 = combien;
 		}
 	}
